@@ -2,6 +2,12 @@
 This plugin will help you update the files associated with the known security fixes as listed below.
 It will overwrite the files and then auto uninstalls itself again.
 
+> [!IMPORTANT] 
+> 2026-12-01: We won't be porting back non critical security issues anymore. If you're still on J3 it is time for you to upgrade. We've been supporting this for a long time and i feel it is time to stop doing this. Only for big security issues we'll consider releasing a new version.
+
+## Version 1.1.7 fixes the below security issue with the cache handler
+- [20261201] - Core - PHP object injection through file cache guard handling More info: https://developer.joomla.org/security-centre/1158-20261201-core-php-object-injection-through-file-cache-guard-handling.html
+
 ## Version 1.1.6 fixes the below security issues (it also contains all previous versions fixes)
 - Core - XSS filter bypass in InputFilter when an attribute value contains invalid UTF-8. checkAttribute() treated a null result from preg_replace() as an empty string, which skipped the javascript: and data: checks. This was a regression introduced by this package's CVE-2025-54476 backport (present since V1.0.9); stock Joomla 3.10.12 was not affected. Reported privately by Niel Buys.
 
